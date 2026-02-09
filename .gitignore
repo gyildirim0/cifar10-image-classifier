@@ -1,0 +1,13 @@
+.venv/
+
+__pycache__/
+*.pyc
+
+.idea/
+
+data/
+models/
+*.pt
+
+.DS_Store
+Thumbs.db
