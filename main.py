@@ -7,7 +7,6 @@ from test import test
 from example_test import test_image
 import argparse
 
-
 parser = argparse.ArgumentParser()
 parser.add_argument("--train", action="store_true")
 parser.add_argument("--epoch", type=int, required=True)
